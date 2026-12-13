@@ -10,8 +10,8 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Pursuing MCA from Integral University.
-- 💻 Interested in Python and Web Development.
+- 🎓 MCA from Integral University.
+- 💻 Interested in Data Analytics and Web Development (Python).
 - 🌱 Currently improving my programming and problem-solving skills.
 - 📊 Learning Data Analytics and Power BI.
 - 🔭 Working on Django-based projects.
