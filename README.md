@@ -22,7 +22,7 @@
 
 ## 🛠️ Languages and Tools
 
-<p align="left">
+<p align="center" >
 <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" /></a>
 <a href="https://www.w3.org/html/"><img src="https://skillicons.dev/icons?i=html" /></a>
 <a href="https://www.w3.org/Style/CSS/"><img src="https://skillicons.dev/icons?i=css" /></a>
