@@ -7,7 +7,7 @@
 </p>
 
 ---
-
+<p align="left">
 ## 👨‍💻 About Me
 
 - 🎓 MCA from Integral University.
@@ -21,7 +21,7 @@
 ---
 
 ## 🛠️ Languages and Tools
-
+<p align="left">
 <p align="center" >
 <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" /></a>
 <a href="https://www.w3.org/html/"><img src="https://skillicons.dev/icons?i=html" /></a>
@@ -33,12 +33,12 @@
 <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" /></a>
 <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" /></a>
 <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" /></a>
-</p>
+
 
 **Other Skills:** C, C++, Excel, Power BI, Google Sheets.
-
+</p>
 ---
-
+<p align="left">
 ## 🚀 My Projects
 
 | Project | Description | Technology |
@@ -48,9 +48,10 @@
 | College Practice | College web development practice | HTML, CSS |
 
 ---
-
+</p>
+<p align="center">
 ## 📊 GitHub Statistics
-
+</p>
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=saurabh00maurya&show_icons=true&theme=tokyonight" height="165" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saurabh00maurya&layout=compact&theme=tokyonight" height="165" />
@@ -62,7 +63,7 @@
 
 ---
 
-## 🤝 Connect With Me
+<p align="center">## 🤝 Connect With Me </p>
 
 <p align="left">
 <a href="https://github.com/saurabh00maurya">
